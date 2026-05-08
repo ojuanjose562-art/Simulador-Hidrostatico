@@ -2,7 +2,7 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
 
-public class MuroContencionPRO extends JFrame {
+public class Contencion extends JFrame {
 
 private JLabel lbl1;
 private JLabel lbl2;
@@ -18,9 +18,9 @@ private SimulacionPanel simulacion;
 private GraficaPresionPanel graficaPresion;
 private Timer timerAlerta;
 
-public MuroContencionPRO() {
+public Contencion() {
 
-        setTitle("Simulador de Muro de Contención — Hidrostática PRO");
+        setTitle(" Simulador de Muro de Contención ");
         setSize(1000, 700);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -69,7 +69,7 @@ public MuroContencionPRO() {
                 BorderFactory.createEmptyBorder(3, 6, 3, 6)));
         txtAlturaMuro.setFont(new Font("Segoe UI", Font.PLAIN, 13));
 
-        btnSimular = new JButton("▶  SIMULAR") {
+        btnSimular = new JButton("SIMULAR") {
                 @Override protected void paintComponent(Graphics g) {
                 Graphics2D g2 = (Graphics2D) g;
                 g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
@@ -104,7 +104,7 @@ public MuroContencionPRO() {
         lblPresion.setForeground(new Color(100, 200, 255));
         lblPresion.setFont(new Font("Segoe UI", Font.BOLD, 12));
 
-        lblAlerta = new JLabel("⬤  SISTEMA ESTABLE");
+        lblAlerta = new JLabel("SISTEMA ESTABLE");
         lblAlerta.setForeground(new Color(80, 220, 120));
         lblAlerta.setFont(new Font("Segoe UI", Font.BOLD, 13));
 
@@ -824,7 +824,7 @@ public static void main(String[] args) {
         SwingUtilities.invokeLater(new Runnable() {
         @Override
         public void run() {
-                new MuroContencionPRO().setVisible(true);
+                new Contencion().setVisible(true);
                 }
         });
 }
